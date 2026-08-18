@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+venv/
+.env
+# never commit rendered cluster values: they contain masterkey/api tokens
+*values*.yaml
+backup/
